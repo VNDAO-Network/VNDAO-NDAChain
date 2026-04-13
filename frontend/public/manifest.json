@@ -1,0 +1,7 @@
+{
+  "name": "VNDAO NDAChain UI",
+  "short_name": "VNDAO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff"
+}

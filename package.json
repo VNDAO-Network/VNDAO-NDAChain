@@ -1,0 +1,11 @@
+{
+  "name": "vndao-ndachain",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "devDependencies": {
+    "hardhat": "^2.16.0"
+  }
+}

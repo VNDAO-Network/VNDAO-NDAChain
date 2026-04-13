@@ -1,0 +1,8 @@
+{
+  "name": "vndao-ndachain-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Start mobile app'"
+  }
+}
